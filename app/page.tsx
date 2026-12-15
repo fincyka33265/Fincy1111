@@ -1,12 +1,12 @@
 import TopBar from "@/components/TopBar";
 import ProjectMatrix from "@/components/ProjectMatrix";
 
-const stats = [
-  { num: "96", text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-  { num: "12", text: "Sed do eiusmod tempor incididunt ut labore et dolore." },
-  { num: "8 yrs", text: "Ut enim ad minim veniam, quis nostrud exercitation." },
-  { num: "4.9", text: "Duis aute irure dolor in reprehenderit in voluptate." },
-];
+// const stats = [
+//   { num: "96", text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+//   { num: "12", text: "Sed do eiusmod tempor incididunt ut labore et dolore." },
+//   { num: "8 yrs", text: "Ut enim ad minim veniam, quis nostrud exercitation." },
+//   { num: "4.9", text: "Duis aute irure dolor in reprehenderit in voluptate." },
+// ];
 
 const work = [
   { title: "Project One", year: "2026" },
@@ -17,10 +17,10 @@ const work = [
 ];
 
 const skills = [
-  ["Skill One", "Lorem"],
-  ["Skill Two", "Ipsum"],
-  ["Skill Three", "Dolor"],
-  ["Skill Four", "Amet"],
+  ["Skill One", "Python"],
+  ["Skill Two", "Java"],
+  ["Skill Three", "C"],
+  ["Skill Four", "C++"],
 ];
 
 export default function Home() {

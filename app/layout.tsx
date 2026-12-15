@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Your Name | Portfolio",
-  description: "Placeholder description for a minimal portfolio website.",
+  title: "Fincy K A | Portfolio",
+  description: "Aspiring data analyst and software engineer.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

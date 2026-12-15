@@ -30,9 +30,9 @@ export default function Home() {
       <div className="wrap">
         <div className="masthead">
           <div className="logo">
-            <b>yourname</b> | Portfolio
+            <b>Fincy</b> | Portfolio
           </div>
-          <div className="meta">Placeholder tagline &middot; Available for work</div>
+          <div className="meta">An aspiring data analyst &middot; Available for work</div>
         </div>
 
         <section id="overview">
@@ -41,9 +41,7 @@ export default function Home() {
               <div className="eyebrow">01 &mdash; Overview</div>
               <h1>Designer &amp; developer building thoughtful things.</h1>
               <p className="lede">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                Motivated Computer Science graduate with a foundation in software engineering, artifical intelligence, machine learning, and data analytics.
               </p>
             </div>
             <ProjectMatrix />
@@ -59,7 +57,7 @@ export default function Home() {
           ))}
         </div>
 
-        <section id="work">
+        {/* <section id="work">
           <div className="eyebrow">02 &mdash; Selected work</div>
           <h2>Lorem ipsum dolor sit amet.</h2>
           <div className="work-list">
@@ -74,21 +72,18 @@ export default function Home() {
               </a>
             ))}
           </div>
-        </section>
+        </section> */}
 
         <section id="about">
-          <div className="eyebrow">03 &mdash; About</div>
+          <div className="eyebrow">02 &mdash; About</div>
           <h2>Duis aute irure dolor.</h2>
           <div className="two-col">
             <div>
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio praesent
-                libero. Sed cursus ante dapibus diam. Sed nisi nulla quis sem at nibh elementum
-                imperdiet.
+                Has a strong foundation in Python (numpy, matplotlib, django), Java, C, Javascript (Next.js), C++ and R.
               </p>
               <p>
-                Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris
-                massa vestibulum lacinia arcu eget nulla.
+                ---
               </p>
             </div>
             <ul className="skills">
@@ -105,18 +100,18 @@ export default function Home() {
         <section id="contact">
           <div className="eyebrow">04 &mdash; Contact</div>
           <h2>Let&apos;s work together.</h2>
-          <a className="contact-link" href="mailto:hello@example.com">
-            hello@example.com
+          <a className="contact-link" href="mailto:fincyka33265@gmail.com">
+            fincyka33265@gmail.com
           </a>
           <div className="socials">
-            <a href="#">GitHub</a>
+            <a href="https://github.com/fincyka33265">GitHub</a>
             <a href="#">LinkedIn</a>
             <a href="#">Twitter</a>
           </div>
         </section>
 
         <footer>
-          <span>&copy; 2026 Your Name</span>
+          <span>&copy; 2026 Fincy K A</span>
           <span>Built with Next.js</span>
         </footer>
       </div>

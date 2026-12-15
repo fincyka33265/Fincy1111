@@ -44,7 +44,7 @@ export default function ProjectMatrix() {
   return (
     <div>
       <div className="matrix-head">
-        <h3>Project matrix, one square per placeholder project</h3>
+        <h3>Project matrix</h3>
         <div className="seg" role="group" aria-label="Group projects by">
           {(["All", "Type", "Year", "Role"] as Mode[]).map((m) => (
             <button key={m} aria-pressed={mode === m} onClick={() => setMode(m)}>
@@ -54,7 +54,7 @@ export default function ProjectMatrix() {
         </div>
       </div>
 
-      <div className="matrix" role="img" aria-label={`${TOTAL} placeholder projects grouped by ${mode}`}>
+      <div className="matrix" role="img" aria-label={`${TOTAL} projects grouped by ${mode}`}>
         {order.map((idx) => (
           <div
             key={idx}
@@ -74,13 +74,13 @@ export default function ProjectMatrix() {
           ))}
       </div>
 
-      <p className="caption">
+      {/* <p className="caption">
         <span className="fig">Fig. 01</span>
         <br />
         Placeholder matrix of {TOTAL} projects; select a grouping above to regroup and recolor.
         <br />
         <span className="source">Source: placeholder data, n = {TOTAL}</span>
-      </p>
+      </p> */}
     </div>
   );
 }

@@ -80,7 +80,7 @@ export default function ProjectMatrix() {
         Placeholder matrix of {TOTAL} projects; select a grouping above to regroup and recolor.
         <br />
         <span className="source">Source: placeholder data, n = {TOTAL}</span>
-      </p> */}
+      </p> */} 
     </div>
   );
 }
